@@ -2,8 +2,6 @@
 
 <br/>
 
-## Changes/Events
-
 ### 2022-09-02 - Full Static Typing
 
 Release [`v4.0.5`](https://github.com/tum-esm/pyra/releases/tag/v4.0.5) includes static types for the whole codebase. Additionally, we run strict [Mypy](https://github.com/python/mypy) checks on the whole code to detect any typing issues. The initial addition of static types is quite a bit of work for big codebases but there are many benefits when having it. So now, we have it.
