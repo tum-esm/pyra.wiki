@@ -1,0 +1,1 @@
+This page one contains the Architectural Decision Notes of Pyra. The rest of the documentation can be found at https://pyra.esm.ei.tum.de/. This wiki is faster to edit and makes it easier to link GitHub items (issues, etc.).
