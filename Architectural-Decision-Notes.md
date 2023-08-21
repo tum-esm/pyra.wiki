@@ -33,3 +33,11 @@ _Moritz decided this and Patrick agreed in July 2022, when starting with the IDP
 Release [`v4.0.7`](https://github.com/tum-esm/pyra/releases/tag/v4.0.7) introduced tiny bug - not crucial but annoying. The bug is described in [issue #151](https://github.com/tum-esm/pyra/issues/151). The reason why this bug made it into the release was that we tested `4.0.7` on our _ma_ system which was the only one not affected by the bug. The one-line fix was implemented locally instead of waiting for the next release and included in release [`v4.0.8`](https://github.com/tum-esm/pyra/releases/tag/v4.0.8).
 
 _Moritz developed, tested and released `4.0.7` after talking with Patrick about it. He notified Patrick and Andreas about the bug and its fix. Note added on 2023-08-21._
+
+<br/>
+
+### 2023-06-01 - Migration of utilities to `tum-esm-utils`
+
+Release [`v4.0.8`](https://github.com/tum-esm/pyra/releases/tag/v4.0.8) started moving some of the utility functionality out of the Pyra codebase to the Python library `tum-esm-utils` (https://github.com/tum-esm/utils). The functionality stays the same but is better tested and documented and is reusable in other projects.
+
+_Moritz decided this and wrote the `tum-esm-utils` library. Patrick agreed that this was a good idea when I (Moritz) proposed this idea to him in February/March 2023. Note added on 2023-08-21._
