@@ -26,3 +26,10 @@ Release [`v4.0.7`](https://github.com/tum-esm/pyra/releases/tag/v4.0.7) refactor
 
 _Moritz decided this and Patrick agreed in July 2022, when starting with the IDP. Note added on 2023-08-21._
 
+<br/>
+
+### 2023-02-14 - `RuntimeError` of PLC
+
+Release [`v4.0.7`](https://github.com/tum-esm/pyra/releases/tag/v4.0.7) introduced tiny bug - not crucial but annoying. The bug is described in [issue #151](https://github.com/tum-esm/pyra/issues/151). The reason why this bug made it into the release was that we tested `4.0.7` on our _ma_ system which was the only one not affected by the bug. The one-line fix was implemented locally instead of waiting for the next release and included in release [`v4.0.8`](https://github.com/tum-esm/pyra/releases/tag/v4.0.8).
+
+_Moritz developed, tested and released `4.0.7` after talking with Patrick about it. He notified Patrick and Andreas about the bug and its fix. Note added on 2023-08-21._
