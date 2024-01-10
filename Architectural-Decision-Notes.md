@@ -57,3 +57,15 @@ _Moritz planned this release in 2022-09 with feedback from Andreas regarding the
 Instead of implementing our own UI primitives (text fields, buttons, etc.) I want to relay more on libraries. The problem with common UI libraries is that you install it into a dependency folder - like `node_modules/` - and cannot easily include personal changes in your repository. The approach of [TailwindUI](https://tailwindui.com/) gives you the component code for copying and pasting it. However, TailwindUI does not turn its primitives into React components - like a reusable button component - but leaves that to the user. [shadcn/ui](https://ui.shadcn.com/) is similar to TailwindUI in terms of looks but makes it very easy to copy the primitives into your project and - most importantly - gives you the primitives. The refinement of the UI is tracked here: https://github.com/tum-esm/pyra/issues/175.
 
 _Moritz decided this on his own because he is the only one working on UI code, and it will not change any UI logic. Note added on 2023-08-21._
+
+<br/>
+
+### 2024-01 - Migrating from Poetry to PDM
+
+Poetry breaks very often and changes installation mechanisms frequently. Every time we do a Pyra update, something inside Poetry is broken. That is why I no longer want to depend on poetry in production environments.
+
+With Poetry I would have to poetry export -f requirements.txt, every time, I change dependencies and include the requirements.txt in the repository. In production, I can pip install -r requirements.txt.
+
+[PDM](https://pdm-project.org/latest/) is an alternative to Poetry and produces a pyproject.toml that is directly usable by pip. On top of that it seems to be be more stable (less breaking releases, constant installation instructions).
+
+_Moritz decided this on his own because he has written the Setup Tool which currently requires Poetry (not only pip). Note added on 2024-01-10._
