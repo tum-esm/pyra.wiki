@@ -68,4 +68,4 @@ With Poetry I would have to poetry export -f requirements.txt, every time, I cha
 
 [PDM](https://pdm-project.org/latest/) is an alternative to Poetry and produces a pyproject.toml that is directly usable by pip. On top of that it seems to be be more stable (less breaking releases, constant installation instructions).
 
-_Moritz decided this on his own because he has written the Setup Tool which currently requires Poetry (not only pip). Note added on 2024-01-10._
+_Moritz decided this on his own because he developed the DevOps and the setup tool and is the only active developer of Pyra. Note added on 2024-01-10._
